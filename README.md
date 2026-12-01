@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Ayan16662/DSA/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/Ayan16662/DSA/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/Ayan16662/DSA/tree/master/1688-count-of-matches-in-tournament) |
+| [3174-clear-digits](https://github.com/Ayan16662/DSA/tree/master/3174-clear-digits) |
 ## Greedy
 |  |
 | ------- |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Ayan16662/DSA/tree/master/0415-add-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ayan16662/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ayan16662/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3174-clear-digits](https://github.com/Ayan16662/DSA/tree/master/3174-clear-digits) |
 ## String Matching
 |  |
 | ------- |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ayan16662/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [3174-clear-digits](https://github.com/Ayan16662/DSA/tree/master/3174-clear-digits) |
 ## Matrix
 |  |
 | ------- |
