@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Ayan16662/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Ayan16662/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Ayan16662/DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Ayan16662/DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Ayan16662/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Ayan16662/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ayan16662/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Ayan16662/DSA/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Ayan16662/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/Ayan16662/DSA/tree/master/0645-set-mismatch) |
 ## Linked List
@@ -283,4 +285,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ayan16662/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Ayan16662/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
