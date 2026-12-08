@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Ayan16662/DSA/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Ayan16662/DSA/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Ayan16662/DSA/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/Ayan16662/DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Ayan16662/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Ayan16662/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Ayan16662/DSA/tree/master/0053-maximum-subarray) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Ayan16662/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Ayan16662/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Ayan16662/DSA/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Ayan16662/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Ayan16662/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Ayan16662/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ayan16662/DSA/tree/master/0075-sort-colors) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Ayan16662/DSA/tree/master/0039-combination-sum) |
+| [0047-permutations-ii](https://github.com/Ayan16662/DSA/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Ayan16662/DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Ayan16662/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
